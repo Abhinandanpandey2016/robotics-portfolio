@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#071322" />
+    <meta name="description" content="Abhinandan Pandey is a mechatronics and robotics engineer working across mobile robotics, control systems, and reinforcement learning." />
+    <title>Abhinandan Pandey — Robotics & Control</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Abhinandan Pandey, back to top"><span class="brand-mark">AP</span><span class="brand-text">Abhinandan Pandey</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#work">Selected work</a>
+        <a href="#approach">Approach</a>
+        <a href="#coursework">Coursework</a>
+      </nav>
+      <a class="header-contact" href="mailto:abhinandanpandey98@gmail.com">Get in touch</a>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero section-shell">
+        <div class="hero-copy">
+          <div class="eyebrow">MOBILE ROBOTICS · CONTROL SYSTEMS · LEARNING</div>
+          <h1>Hi, I’m Abhinandan. I work on <em>robotics and control.</em></h1>
+          <p class="hero-lede">I’m an engineering enthusiast with a strong foundation in physics, dynamics, and control. I enjoy starting from first principles, building a model, and testing whether it holds up on a real system.</p>
+          <p class="hero-secondary">I’m finishing my master’s thesis in Mechatronics &amp; Robotics at Politecnico di Milano. I’m looking for research opportunities in mobile robotics and control, using both model-based and learning-based approaches.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">See the work</a>
+            <a class="button button-outline" href="assets/Abhinandan_Pandey_Robotics_CV.pdf" target="_blank" rel="noopener">View CV <span class="button-meta">PDF · 2 pages</span></a>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="assets/go2-d1-robot.jpg" alt="Unitree Go2 quadruped with D1 manipulator in the robotics lab" width="640" height="769" />
+          <figcaption>Unitree Go2–D1 · Master’s thesis hardware</figcaption>
+        </figure>
+      </section>
+
+      <div class="credentials section-shell" aria-label="Background highlights">
+        <div><span class="credentials-label">EDUCATION</span><strong>M.Sc. Mechatronics &amp; Robotics</strong><span>Politecnico di Milano</span></div>
+        <div><span class="credentials-label">CURRENT WORK</span><strong>Whole-body robot control</strong><span>Unitree Go2–D1</span></div>
+        <div><span class="credentials-label">EXPERIENCE</span><strong>Nearly 3 years at Bajaj Auto</strong><span>CAE structural durability</span></div>
+      </div>
+
+      <section id="work" class="work-section section-shell">
+        <div class="section-heading">
+          <div><span class="section-kicker">SELECTED WORK</span><h2>Robotics work, on video.</h2></div>
+          <p>These are two separate reinforcement learning tasks. The clips show what I have worked on, in simulation and on hardware.</p>
+        </div>
+
+        <article class="project project-primary">
+          <div class="project-media">
+            <video autoplay muted loop playsinline preload="metadata" poster="assets/go2-d1-robot.jpg" data-ambient aria-label="Physical deployment of a whole-body policy on the Unitree Go2-D1">
+              <source src="assets/go2-d1-hardware-deployment.mp4" type="video/mp4" />
+              Your browser does not support embedded video. <a href="assets/go2-d1-hardware-deployment.mp4">Download the hardware demonstration</a>.
+            </video>
+            <span class="media-tag">PHYSICAL DEPLOYMENT</span>
+            <button class="video-toggle" type="button" aria-label="Pause physical deployment video" data-video-toggle><span aria-hidden="true">Ⅱ</span></button>
+          </div>
+          <div class="project-copy">
+            <span class="project-index">01 / REAL-WORLD DEPLOYMENT</span>
+            <h3>Whole-body policy on the Unitree Go2–D1</h3>
+            <p>A reinforcement learning policy deployed on a physical quadruped and manipulator, tracking a commanded <strong>6D end-effector pose</strong> (position and orientation) together with <strong>3D base velocity</strong> commands.</p>
+            <p>My thesis work connects the control pipeline to hardware and uses command and feedback experiments to understand actuator behaviour, timing, and the sim-to-real gap.</p>
+            <div class="tag-row"><span>Physical deployment</span><span>Whole-body control</span><span>Sim-to-real</span></div>
+          </div>
+        </article>
+
+        <article class="simulation-project">
+          <div class="simulation-intro">
+            <div><span class="project-index">02 / LEARNING-BASED CONTROL</span><h3>Locomotion and posture control</h3></div>
+            <div><p>A separate PPO-based task for quadruped locomotion and posture control, trained in <strong>Isaac Sim/Lab</strong> and tested in <strong>MuJoCo</strong> to observe behaviour outside the training simulator.</p><div class="tag-row"><span>Reinforcement learning</span><span>Isaac Sim/Lab</span><span>MuJoCo</span></div></div>
+          </div>
+          <div class="simulation-clips">
+            <figure class="video-figure"><video autoplay muted loop playsinline preload="metadata" data-ambient aria-label="Locomotion and posture control policy simulation test"><source src="assets/isaac-locomotion-posture.mp4" type="video/mp4" />Your browser does not support embedded video. <a href="assets/isaac-locomotion-posture.mp4">Download the simulator test</a>.</video><button class="video-toggle" type="button" aria-label="Pause locomotion policy video" data-video-toggle><span aria-hidden="true">Ⅱ</span></button><figcaption>Locomotion and posture policy test</figcaption></figure>
+            <figure class="video-figure"><video autoplay muted loop playsinline preload="metadata" data-ambient aria-label="Parallel locomotion and posture control simulation rollout"><source src="assets/isaac-parallel-rollout.mp4" type="video/mp4" />Your browser does not support embedded video. <a href="assets/isaac-parallel-rollout.mp4">Download the parallel rollout</a>.</video><button class="video-toggle" type="button" aria-label="Pause parallel simulation video" data-video-toggle><span aria-hidden="true">Ⅱ</span></button><figcaption>Parallel simulation rollout</figcaption></figure>
+          </div>
+        </article>
+      </section>
+
+      <section id="approach" class="approach-section">
+        <div class="section-shell approach-inner">
+          <div class="approach-intro"><span class="section-kicker">HOW I WORK</span><h2>Start with the physics.<br /><em>Then test the model.</em></h2></div>
+          <div class="approach-copy">
+            <p>My starting point is the physics: dynamics, constraints, sensing, and what the actuators can actually do. I use model-based control and estimation to make those assumptions explicit, and learning-based methods where they help with the remaining complexity.</p>
+            <p>Simulation is a powerful working model, but hardware exposes the gaps. I find the most rewarding part of research is closing that loop with measurement and iteration.</p>
+            <p class="approach-footnote">Earlier at Bajaj Auto, I applied the same discipline to CAE simulations for vehicle and body-in-white structural durability, connecting analysis with physical validation.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="coursework" class="coursework-section section-shell">
+        <div class="section-heading">
+          <div><span class="section-kicker">ACADEMIC FOUNDATION</span><h2>Coursework that informs the work.</h2></div>
+          <p>Selected master’s coursework at Politecnico di Milano. The full course list and results are on page two of my CV.</p>
+        </div>
+        <div class="course-grid">
+          <div class="course-group"><span class="course-group-label">CONTROL &amp; ESTIMATION</span><ul><li>Mechatronic Systems A <small>Optimal control · state estimation</small></li><li>Methods and Technologies for Feedback Control Systems</li><li>Data Analysis for Mechanical System Identification</li><li>Nonlinear Optimization</li><li>Robust Control <small>In progress</small></li></ul></div>
+          <div class="course-group"><span class="course-group-label">ROBOTICS &amp; LEARNING</span><ul><li>Machine Learning for Mechanical Systems</li><li>Autonomous Vehicles</li><li>Lab – Bioinspired Robotics</li><li>Advanced Dynamics of Mechanical Systems</li></ul></div>
+          <div class="course-group"><span class="course-group-label">PHYSICAL SYSTEMS</span><ul><li>Actuating Devices for Mechanical Systems</li><li>Fundamentals of Electronics – Analog</li></ul></div>
+        </div>
+        <a class="coursework-link" href="assets/Abhinandan_Pandey_Robotics_CV.pdf" target="_blank" rel="noopener">View the full CV and course results <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-shell footer-inner"><div><span class="footer-name">Abhinandan Pandey</span><p>Open to research opportunities in mobile robotics and control.</p></div><div class="footer-links"><a href="mailto:abhinandanpandey98@gmail.com">abhinandanpandey98@gmail.com</a><a href="https://github.com/Abhinandanpandey2016" target="_blank" rel="noopener">GitHub</a></div></div>
+    </footer>
+    <script src="scripts.js" defer></script>
+  </body>
+</html>
