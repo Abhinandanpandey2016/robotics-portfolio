@@ -48,17 +48,30 @@
       <section id="work" class="work-section section-shell">
         <div class="section-heading">
           <div><span class="section-kicker">SELECTED WORK</span><h2>Robotics work, on video.</h2></div>
-          <p>These are two separate reinforcement learning tasks. The clips show what I have worked on, in simulation and on hardware.</p>
+          <p>Two reinforcement learning tasks, shown through physical deployments and simulation.</p>
         </div>
 
         <article class="project project-primary">
           <div class="project-media">
-            <video autoplay muted loop playsinline preload="metadata" poster="assets/go2-d1-robot.jpg" data-ambient aria-label="Physical deployment of a whole-body policy on the Unitree Go2-D1">
-              <source src="assets/go2-d1-hardware-deployment.mp4" type="video/mp4" />
-              Your browser does not support embedded video. <a href="assets/go2-d1-hardware-deployment.mp4">Download the hardware demonstration</a>.
-            </video>
             <span class="media-tag">PHYSICAL DEPLOYMENT</span>
-            <button class="video-toggle" type="button" aria-label="Pause physical deployment video" data-video-toggle><span aria-hidden="true">Ⅱ</span></button>
+            <div class="physical-clips">
+              <figure class="physical-clip">
+                <video autoplay muted loop playsinline preload="metadata" poster="assets/go2-d1-robot.jpg" data-ambient aria-label="Whole-body policy deployment on the Unitree Go2-D1">
+                  <source src="assets/go2-d1-hardware-deployment.mp4" type="video/mp4" />
+                  Your browser does not support embedded video. <a href="assets/go2-d1-hardware-deployment.mp4">Download the hardware demonstration</a>.
+                </video>
+                <button class="video-toggle" type="button" aria-label="Pause whole-body deployment video" data-video-toggle><span aria-hidden="true">Ⅱ</span></button>
+                <figcaption>Whole-body policy</figcaption>
+              </figure>
+              <figure class="physical-clip">
+                <video autoplay muted loop playsinline preload="metadata" poster="assets/lopo-simplified-poster.jpg" data-ambient aria-label="Second physical deployment of the Go2-D1 robot">
+                  <source src="assets/lopo-simplified.mp4" type="video/mp4" />
+                  Your browser does not support embedded video. <a href="assets/lopo-simplified.mp4">Download the second deployment clip</a>.
+                </video>
+                <button class="video-toggle" type="button" aria-label="Pause second deployment video" data-video-toggle><span aria-hidden="true">Ⅱ</span></button>
+                <figcaption>Second hardware run</figcaption>
+              </figure>
+            </div>
           </div>
           <div class="project-copy">
             <span class="project-index">01 / REAL-WORLD DEPLOYMENT</span>
@@ -89,6 +102,15 @@
             <p>My starting point is the physics: dynamics, constraints, sensing, and what the actuators can actually do. I use model-based control and estimation to make those assumptions explicit, and learning-based methods where they help with the remaining complexity.</p>
             <p>Simulation is a powerful working model, but hardware exposes the gaps. I find the most rewarding part of research is closing that loop with measurement and iteration.</p>
             <p class="approach-footnote">Earlier at Bajaj Auto, I applied the same discipline to CAE simulations for vehicle and body-in-white structural durability, connecting analysis with physical validation.</p>
+          </div>
+        </div>
+        <div class="section-shell walking-showcase">
+          <div class="walking-heading"><span class="section-kicker">ON THE LAB FLOOR</span><p>Go2–D1 walking on hardware</p></div>
+          <div class="walking-stage">
+            <figure class="walking-clip">
+              <video autoplay muted loop playsinline preload="metadata" poster="assets/go2-d1-walking-poster.jpg" data-ambient aria-label="Go2-D1 walking through the robotics lab"><source src="assets/go2-d1-walking.mp4" type="video/mp4" />Your browser does not support embedded video. <a href="assets/go2-d1-walking.mp4">Download the walking clip</a>.</video>
+              <button class="video-toggle" type="button" aria-label="Pause walking video" data-video-toggle><span aria-hidden="true">Ⅱ</span></button>
+            </figure>
           </div>
         </div>
       </section>
