@@ -8,9 +8,6 @@ function updateToggle(video) {
   button.querySelector('span').textContent = paused ? '▶' : 'Ⅱ';
   const subject = video.getAttribute('aria-label') || 'video';
   button.setAttribute('aria-label', `${paused ? 'Play' : 'Pause'} ${subject}`);
-  if (video.parentElement.classList.contains('walking-clip')) {
-    video.parentElement.classList.toggle('is-paused', paused);
-  }
 }
 
 const observer = new IntersectionObserver((entries) => {
